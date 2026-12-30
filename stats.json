@@ -1,0 +1,48 @@
+{
+ "repo": "34000-stormwater-apis-for-agents-by-agentpopulation",
+ "title": "Stormwater API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 34367,
+ "unique_urls": 34367,
+ "services": 3793,
+ "formats": {
+  "json": 34130,
+  "xml": 48,
+  "geojson": 169,
+  "csv": 20
+ },
+ "categories": {
+  "Government & Open Data": 13202,
+  "Navigation & Geo/Maps": 12708,
+  "Transport & Mobility": 2819,
+  "Hydrology & Oceans": 1864,
+  "Weather & Climate": 1545,
+  "Environment": 1275,
+  "Hazards": 396,
+  "Energy": 192,
+  "Maritime": 97,
+  "Aviation": 82,
+  "Finance": 72,
+  "Statistics & Economy": 60,
+  "Health": 39,
+  "Science": 16
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `storm, stormwater, drainage, catchbasin`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Stormwater_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 34367
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
